@@ -41,9 +41,9 @@ INGREDIENTS = [
 ]
 
 LATEST = [
-    ("No existe falta de tiempo sino de prioridades", "13 de octubre de 2023", "Una historia de supervivencia en el desierto de Gobi para preguntarte qué priorizas.", "https://promimente.wordpress.com/2023/10/13/no-existe-falta-de-tiempo-sino-de-prioridades/"),
-    ("Nuestra historia", "1 de mayo de 2023", "Cómo un problema de salud y un tratamiento con plantas nos llevaron a unir salud personal, salud del suelo y libertad.", "https://promimente.wordpress.com/2023/05/01/nuestra-historia/"),
-    ("No somos la especie más inteligente", "25 de abril de 2023", "Plantas y hongos muestran una forma de inteligencia. Por qué los adaptógenos apuntan a la causa y no solo al síntoma.", "https://promimente.wordpress.com/2023/04/25/no-somos-la-especie-mas-inteligente/"),
+    ("No existe falta de tiempo sino de prioridades", "13 de octubre de 2026", "Una historia de supervivencia en el desierto de Gobi para preguntarte qué priorizas.", "https://promimente.wordpress.com/2023/10/13/no-existe-falta-de-tiempo-sino-de-prioridades/"),
+    ("Nuestra historia", "1 de mayo de 2026", "Cómo un problema de salud y un tratamiento con plantas nos llevaron a unir salud personal, salud del suelo y libertad.", "https://promimente.wordpress.com/2023/05/01/nuestra-historia/"),
+    ("No somos la especie más inteligente", "25 de abril de 2026", "Plantas y hongos muestran una forma de inteligencia. Por qué los adaptógenos apuntan a la causa y no solo al síntoma.", "https://promimente.wordpress.com/2023/04/25/no-somos-la-especie-mas-inteligente/"),
 ]
 
 REVIEWS = [

@@ -46,6 +46,13 @@ LATEST = [
     ("No somos la especie más inteligente", "25 de abril de 2023", "Plantas y hongos muestran una forma de inteligencia. Por qué los adaptógenos apuntan a la causa y no solo al síntoma.", "https://promimente.wordpress.com/2023/04/25/no-somos-la-especie-mas-inteligente/"),
 ]
 
+REVIEWS = [
+    ("La verdad, me siento de locos. ¿Has visto la película Limitless? Así me siento.", "Gonzalo C."),
+    ("Me encantó. Sentí que todo el día estuve alerta y mi cerebro no tuvo el bajón de la tarde. Y sin café.", "David G."),
+    ("Solo los dos primeros días sentí algo de ansiedad, pero nada más. Diría que sí, más enfocada.", "Caro B."),
+    ("Sí, más lucidez.", "Ramiro E."),
+]
+
 def body():
     benefits = "\n".join(f'''      <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; padding: 8px">
         {icon(p)}
@@ -66,6 +73,10 @@ def body():
         <p style="margin: 0; font-size: 15px; line-height: 1.65">{s}</p>
         <a href="{u}" target="_blank" rel="noopener" style="font-size: 15px; font-weight: 500">Leer artículo ↗</a>
       </article>''' for t, d, s, u in LATEST)
+    reviews = "\n".join(f'''      <figure style="margin: 0; border: 1px solid {CLAY}; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+        <blockquote style="margin: 0; font-family: {SERIF}; font-style: italic; font-size: 22px; line-height: 1.45; flex: 1">“{q}”</blockquote>
+        <figcaption style="font-size: 14px; color: {CLAY}"><span style="font-weight: 500; color: {G}">{n}</span> · Cliente</figcaption>
+      </figure>''' for q, n in REVIEWS)
     return f'''<section style="{WRAP}; padding-top: 72px; padding-bottom: 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 56px; align-items: center">
   <div style="display: flex; flex-direction: column; gap: 22px">
     <p style="{EYEBROW}">Hongos, plantas, adaptógenos y nootrópicos</p>
@@ -134,6 +145,15 @@ def body():
   <h2 style="{H2}; margin-top: 16px">Ingredientes premium y simples</h2>
   <div style="margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
 {ingredients}
+  </div>
+</section>
+
+<section id="resenas" style="{WRAP}; padding-top: 96px">
+  <p style="{EYEBROW}">Reseñas</p>
+  <h2 style="{H2}; margin-top: 16px">Lo que cuentan quienes ya las probaron</h2>
+  <p style="margin: 16px 0 0; {BODY}; max-width: 760px">Mensajes reales de clientes sobre nuestras cápsulas de melena de león con niacina, inspiradas en el protocolo que popularizó el micólogo Paul Stamets. Cada experiencia es personal y los resultados pueden variar.</p>
+  <div style="margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+{reviews}
   </div>
 </section>
 

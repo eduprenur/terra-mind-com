@@ -50,7 +50,7 @@ REVIEWS = [
     ("La verdad, me siento de locos. ¿Has visto la película Limitless? Así me siento.", "Gonzalo C."),
     ("Me encantó. Sentí que todo el día estuve alerta y mi cerebro no tuvo el bajón de la tarde. Y sin café.", "David G."),
     ("Solo los dos primeros días sentí algo de ansiedad, pero nada más. Diría que sí, más enfocada.", "Caro B."),
-    ("Sí, más lucidez.", "Ramiro E."),
+    ("Siento más lucidez.", "Ramiro E."),
 ]
 
 def body():

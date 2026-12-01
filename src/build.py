@@ -14,3 +14,14 @@ for path, title, desc, root in pages:
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(to_static(title, desc, root))
 print("Built", len(pages), "pages")
+
+# QR pages (lean, for mobile data) + their design canvas artboards
+import qr
+CANVAS = os.path.join(os.path.dirname(__file__), "..", "..", "qr-canvas", "project")
+os.makedirs(CANVAS, exist_ok=True)
+for path, board, title, desc, fn in qr.PAGES:
+    out = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    open(out, "w", encoding="utf-8").write(qr.to_static(title, desc, fn()))
+    open(os.path.join(CANVAS, board), "w", encoding="utf-8").write(qr.to_canvas(title, fn(), 390, {"List.dc.html": 844, "TurkeyTail.dc.html": 2100}[board]))
+print("Built", len(qr.PAGES), "QR pages")

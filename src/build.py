@@ -23,5 +23,5 @@ for path, board, title, desc, fn in qr.PAGES:
     out = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(qr.to_static(title, desc, fn()))
-    open(os.path.join(CANVAS, board), "w", encoding="utf-8").write(qr.to_canvas(title, fn(), 390, {"List.dc.html": 844, "TurkeyTail.dc.html": 2100}[board]))
+    open(os.path.join(CANVAS, board), "w", encoding="utf-8").write(qr.to_canvas(title, fn(), 390, {"Main.dc.html": 844, "TurkeyTail.dc.html": 2100}[board]))
 print("Built", len(qr.PAGES), "QR pages")

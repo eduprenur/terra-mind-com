@@ -39,6 +39,8 @@ footer a{{color:{G}}}"""
 
 DISCLAIMER = "*Este producto no pretende diagnosticar, tratar, curar ni prevenir ninguna enfermedad y no reemplaza un tratamiento médico. Consulta a un profesional de la salud antes de consumirlo, especialmente si estás embarazada, lactando o bajo tratamiento."
 
+CANVAS_THUMB = "/_blob/32786735cc77515cc781faa49b55429b"
+
 PRODUCTS = [
     {"slug": "turkey-tail", "name": "Turkey Tail", "sub": "Extracto de hongos · 100 ml",
      "line": "Soporte para el sistema inmunológico.", "price": "$30", "img": THUMB},
@@ -86,7 +88,7 @@ def tt_body():
 
 STATIC_LINKS = {"qr_list": "/product-list-qr/", "qr_turkey-tail": "/product-list-qr/turkey-tail/",
                 "site_home": "/", "site_tt": "/turkey-tail/"}
-CANVAS_LINKS = {"qr_list": "List.dc.html", "qr_turkey-tail": "TurkeyTail.dc.html",
+CANVAS_LINKS = {"qr_list": "Main.dc.html", "qr_turkey-tail": "TurkeyTail.dc.html",
                 "site_home": "https://terra-mind-com.netlify.app/", "site_tt": "https://terra-mind-com.netlify.app/turkey-tail/"}
 
 
@@ -130,7 +132,7 @@ def to_canvas(title, body, w, h):
 <style>{CSS}</style>
 </helmet>
 <div style="background: {CREAM}; color: {G}; min-height: 100%">
-{fill(body, CANVAS_LINKS)}
+{fill(body, CANVAS_LINKS).replace(THUMB, CANVAS_THUMB)}
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{{"$preview":{{"width":{w},"height":{h}}}}}'>
@@ -144,6 +146,6 @@ class Component extends DCLogic {{
 
 
 PAGES = [
-    ("product-list-qr/index.html", "List.dc.html", "Productos · Terra Mind", "Extractos de hongos medicinales Terra Mind.", list_body),
+    ("product-list-qr/index.html", "Main.dc.html", "Productos · Terra Mind", "Extractos de hongos medicinales Terra Mind.", list_body),
     ("product-list-qr/turkey-tail/index.html", "TurkeyTail.dc.html", "Turkey Tail · Terra Mind", "Turkey Tail (Trametes versicolor): el hongo y sus beneficios.", tt_body),
 ]

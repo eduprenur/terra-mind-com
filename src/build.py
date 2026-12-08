@@ -15,6 +15,14 @@ for path, title, desc, root in pages:
     open(out, "w", encoding="utf-8").write(to_static(title, desc, root))
 print("Built", len(pages), "pages")
 
+# Blog articles
+import posts
+for path, key in posts.PAGES:
+    out = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    open(out, "w", encoding="utf-8").write(posts.to_static(key))
+print("Built", len(posts.PAGES), "blog articles")
+
 # QR pages (lean, for mobile data) + their design canvas artboards
 import qr
 CANVAS = os.path.join(os.path.dirname(__file__), "..", "..", "qr-canvas", "project")

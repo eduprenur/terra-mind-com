@@ -81,6 +81,11 @@ def page(active, body):
 
 CANVAS_LINKS = {"home": "Main.dc.html", "blog": "Blog.dc.html", "tt": "TurkeyTail.dc.html"}
 STATIC_LINKS = {"home": "/", "blog": "/blog/", "tt": "/turkey-tail/"}
+# one link key per blog article: @@post_<key>@@
+from posts_meta import POSTS as _POSTS
+for _p in _POSTS:
+    CANVAS_LINKS["post_" + _p[0]] = f"Post-{_p[0]}.dc.html"
+    STATIC_LINKS["post_" + _p[0]] = f"/blog/{_p[0]}/"
 CANVAS_IMG = {"img_bottle": "/_blob/b248a15c27021144ac004b486a865dcd",
               "img_logo": "/_blob/c0f3c055d12214464c9847908471d247",
               "img_logo_cream": "/_blob/aed112ca4d012e4c230c2e152d11d559",

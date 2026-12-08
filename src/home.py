@@ -41,9 +41,9 @@ INGREDIENTS = [
 ]
 
 LATEST = [
-    ("No existe falta de tiempo sino de prioridades", "13 de octubre de 2026", "Una historia de supervivencia en el desierto de Gobi para preguntarte qué priorizas.", "https://promimente.wordpress.com/2023/10/13/no-existe-falta-de-tiempo-sino-de-prioridades/"),
-    ("Nuestra historia", "1 de mayo de 2026", "Cómo un problema de salud y un tratamiento con plantas nos llevaron a unir salud personal, salud del suelo y libertad.", "https://promimente.wordpress.com/2023/05/01/nuestra-historia/"),
-    ("No somos la especie más inteligente", "25 de abril de 2026", "Plantas y hongos muestran una forma de inteligencia. Por qué los adaptógenos apuntan a la causa y no solo al síntoma.", "https://promimente.wordpress.com/2023/04/25/no-somos-la-especie-mas-inteligente/"),
+    ("No existe falta de tiempo sino de prioridades", "13 de octubre de 2023", "Una historia de supervivencia en el desierto de Gobi para preguntarte qué priorizas.", "@@post_falta-de-tiempo@@"),
+    ("Nuestra historia", "1 de mayo de 2023", "Cómo un problema de salud y un tratamiento con plantas nos llevaron a unir salud personal, salud del suelo y libertad.", "@@post_nuestra-historia@@"),
+    ("No somos la especie más inteligente", "25 de abril de 2023", "Plantas y hongos muestran una forma de inteligencia. Por qué los adaptógenos apuntan a la causa y no solo al síntoma.", "@@post_no-somos-la-especie-mas-inteligente@@"),
 ]
 
 REVIEWS = [
@@ -71,7 +71,7 @@ def body():
         <p style="margin: 0; font-size: 13px; color: {CLAY}">{d}</p>
         <h3 style="margin: 0; font-family: {SERIF}; font-weight: 500; font-size: 24px; line-height: 1.25">{t}</h3>
         <p style="margin: 0; font-size: 15px; line-height: 1.65">{s}</p>
-        <a href="{u}" target="_blank" rel="noopener" style="font-size: 15px; font-weight: 500">Leer artículo ↗</a>
+        <a href="{u}" style="font-size: 15px; font-weight: 500">Leer artículo</a>
       </article>''' for t, d, s, u in LATEST)
     reviews = "\n".join(f'''      <figure style="margin: 0; border: 1px solid {CLAY}; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
         <blockquote style="margin: 0; font-family: {SERIF}; font-style: italic; font-size: 22px; line-height: 1.45; flex: 1">“{q}”</blockquote>
@@ -123,7 +123,7 @@ def body():
     <div style="background: {SAGE}; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
       <h3 style="margin: 0; font-family: {SERIF}; font-weight: 500; font-size: 26px">Origen certificado</h3>
       <p style="margin: 0; font-size: 16px; line-height: 1.65">De fincas certificadas en California o cosecha natural en los bosques del norte de Estados Unidos y Canadá, con certificados de trazabilidad.</p>
-      <a href="https://promimente.wordpress.com/2023/05/01/nuestra-historia/" target="_blank" rel="noopener" style="font-size: 15px; font-weight: 500">Conoce nuestra historia ↗</a>
+      <a href="@@post_nuestra-historia@@" style="font-size: 15px; font-weight: 500">Conoce nuestra historia</a>
     </div>
     <div style="background: {SAGE}; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
       <h3 style="margin: 0; font-family: {SERIF}; font-weight: 500; font-size: 26px">Packaging sustentable</h3>

@@ -24,6 +24,9 @@ BTN2 = f"display: inline-flex; align-items: center; justify-content: center; min
 TRUCK = f'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{G}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"></path><circle cx="7" cy="17.5" r="1.6"></circle><circle cx="17" cy="17.5" r="1.6"></circle></svg>'
 
 
+WA_ICON = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8z"></path><path d="M9 9.5c.3 1.8 1.7 3.6 3.6 4.4l1.2-1 1.7.8-.3 1.4c-2.9.2-6.6-3-6.9-6l1.4-.4.8 1.7z"></path></svg>'
+
+
 def nav(active):
     def item(key, label):
         cur = ' aria-current="page"' if key == active else ''
@@ -38,7 +41,7 @@ def nav(active):
       {item("tt", "Turkey Tail")}
       {item("lm", "Lion's Mane")}
       {item("blog", "Blog")}
-      <a href="@@tt@@#comprar" style="{BTN}; min-height: 44px; padding: 10px 22px">Comprar</a>
+      <a href="https://wa.me/593939766616?text=Hola%2C%20quiero%20comprar" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 22px; border-radius: 999px; background: #25D366; color: #0b2e1a; font-size: 15px; font-weight: 600; text-decoration: none">{WA_ICON}Comprar</a>
     </nav>
   </div>
 </header>'''

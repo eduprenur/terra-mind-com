@@ -167,4 +167,5 @@ WA_ICON = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="c
 def wa_button(product, extra=""):
     from urllib.parse import quote
     url = f"https://wa.me/{WA_NUMBER}?text=" + quote(f"Hola, quiero comprar {product}")
-    return f'<a href="{url}" target="_blank" rel="noopener" style="{BTN}; gap: 10px{extra}">{WA_ICON}Pedir por WhatsApp</a>'
+    style = "display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 14px 30px; border-radius: 999px; background: #25D366; color: #0b2e1a; font-size: 16px; font-weight: 600; text-decoration: none; box-shadow: 0 6px 18px rgba(37, 211, 102, 0.35)"
+    return f'<a href="{url}" target="_blank" rel="noopener" style="{style}{extra}">{WA_ICON}Pedir por WhatsApp</a>'

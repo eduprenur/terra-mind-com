@@ -24,6 +24,8 @@ STUDIES = [("Oxidative Stress and Cancer: Advances and Challenges", "https://www
            ("Role of Antioxidants and Natural Products in Inflammation", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5075620/"),
            ("The Antibacterial Activity of Coriolus versicolor Methanol Extract and Its Effect on Ultrastructural Changes of Staphylococcus aureus and Salmonella Enteritidis", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4972825/")]
 
+PRODUCT = 'Turkey Tail'
+
 def body():
     facts = "\n".join(f'''        <div style="border-top: 1px solid {G}; padding-top: 12px"><p style="margin: 0; font-family: {SERIF}; font-size: 28px">{a}</p><p style="margin: 4px 0 0; font-size: 13px; color: {CLAY}">{b}</p></div>''' for a, b in FACTS)
     risky = "\n".join(f'        <li style="display: flex; gap: 12px">{x_icon()}<span>{t}</span></li>' for t in RISKY)
@@ -51,6 +53,7 @@ def body():
     </div>
     <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 8px">
       <p style="margin: 0; font-family: {SERIF}; font-size: 32px">$30</p>
+      {wa_button(PRODUCT)}
       <p style="margin: 0; font-family: {SERIF}; font-style: italic; font-size: 20px; color: {CLAY}">Encuéntranos en tu feria orgánica favorita.</p>
     </div>
     <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px">{TRUCK}Envío gratis a todo el Ecuador.</p>
@@ -151,6 +154,15 @@ def body():
 {studies}
   </ol>
   <p style="margin: 40px 0 0; padding: 20px 24px; border: 1px solid {CLAY}; border-radius: 8px; font-size: 14px; line-height: 1.6; max-width: 900px">*Este producto no pretende diagnosticar, tratar, curar ni prevenir ninguna enfermedad y no reemplaza un tratamiento médico. Consulta a un profesional de la salud antes de consumirlo, especialmente si estás embarazada, lactando o bajo tratamiento.</p>
+</section>
+<section style="{WRAP}; padding-top: 64px">
+  <div style="background: {SAGE}; border-radius: 16px; padding: 40px 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+    <div>
+      <p style="margin: 0; font-family: {SERIF}; font-size: 32px; line-height: 1.2">{PRODUCT} · $30</p>
+      <p style="margin: 8px 0 0; font-size: 16px">Envío gratis a todo el Ecuador.</p>
+    </div>
+    {wa_button(PRODUCT)}
+  </div>
 </section>'''
 
 ROOT = page("tt", body())

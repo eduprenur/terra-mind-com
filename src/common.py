@@ -158,3 +158,13 @@ def to_static(title, desc, root):
 </body>
 </html>
 '''
+
+
+WA_NUMBER = "593939766616"
+WA_ICON = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8z"></path><path d="M9 9.5c.3 1.8 1.7 3.6 3.6 4.4l1.2-1 1.7.8-.3 1.4c-2.9.2-6.6-3-6.9-6l1.4-.4.8 1.7z"></path></svg>'
+
+
+def wa_button(product, extra=""):
+    from urllib.parse import quote
+    url = f"https://wa.me/{WA_NUMBER}?text=" + quote(f"Hola, quiero comprar {product}")
+    return f'<a href="{url}" target="_blank" rel="noopener" style="{BTN}; gap: 10px{extra}">{WA_ICON}Pedir por WhatsApp</a>'

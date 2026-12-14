@@ -36,6 +36,7 @@ def nav(active):
     <nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px">
       {item("home", "Inicio")}
       {item("tt", "Turkey Tail")}
+      {item("lm", "Lion's Mane")}
       {item("blog", "Blog")}
       <a href="@@tt@@#comprar" style="{BTN}; min-height: 44px; padding: 10px 22px">Comprar</a>
     </nav>
@@ -53,6 +54,7 @@ def footer():
       <p style="margin: 0; font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: {GOLD}">Explora</p>
       <a href="@@home@@" style="color: {CREAM}">Inicio</a>
       <a href="@@tt@@" style="color: {CREAM}">Turkey Tail</a>
+      <a href="@@lm@@" style="color: {CREAM}">Lion's Mane</a>
       <a href="@@blog@@" style="color: {CREAM}">Blog</a>
     </div>
     <div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.6">
@@ -79,8 +81,8 @@ def page(active, body):
     return f'<div style="font-family: {SANS}; color: {G}; background: {CREAM}; min-width: 0">\n{nav(active)}\n<main>\n{body}\n</main>\n{footer()}\n</div>'
 
 
-CANVAS_LINKS = {"home": "Main.dc.html", "blog": "Blog.dc.html", "tt": "TurkeyTail.dc.html"}
-STATIC_LINKS = {"home": "/", "blog": "/blog/", "tt": "/turkey-tail/"}
+CANVAS_LINKS = {"home": "Main.dc.html", "blog": "Blog.dc.html", "tt": "TurkeyTail.dc.html", "lm": "LionsMane.dc.html"}
+STATIC_LINKS = {"home": "/", "blog": "/blog/", "tt": "/turkey-tail/", "lm": "/lions-mane/"}
 # one link key per blog article: @@post_<key>@@
 from posts_meta import POSTS as _POSTS
 for _p in _POSTS:
@@ -89,11 +91,13 @@ for _p in _POSTS:
 CANVAS_IMG = {"img_bottle": "/_blob/b248a15c27021144ac004b486a865dcd",
               "img_logo": "/_blob/c0f3c055d12214464c9847908471d247",
               "img_logo_cream": "/_blob/aed112ca4d012e4c230c2e152d11d559",
-              "img_cert": "/_blob/47e067729cf5dc0fe1e6a5cc5c409c1b"}
+              "img_cert": "/_blob/47e067729cf5dc0fe1e6a5cc5c409c1b",
+              "img_lm_bottle": "/_blob/d1cdd98a82f9497f8f267e14e51724bc"}
 STATIC_IMG = {"img_bottle": "/assets/frascos-turkey-tail.jpg",
               "img_logo": "/assets/terra-mind-logo.svg",
               "img_logo_cream": "/assets/terra-mind-logo-cream.svg",
-              "img_cert": "/assets/certificaciones.png"}
+              "img_cert": "/assets/certificaciones.png",
+              "img_lm_bottle": "/assets/frascos-lions-mane.jpg"}
 
 
 def fill(s, links, imgs):

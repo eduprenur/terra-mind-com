@@ -35,7 +35,7 @@ FAQ = [
 ]
 
 INGREDIENTS = [
-    ("Melena de León", "Ayuda a mantener la concentración y mejorar la memoria.", None),
+    ("Melena de León", "Ayuda a mantener la concentración y mejorar la memoria.", "@@lm@@"),
     ("Reishi", "Poderoso adaptógeno que brinda bienestar emocional y mental.", None),
     ("Turkey Tail", "Actúa directamente sobre el sistema inmune y el sistema nervioso central.", "@@tt@@"),
 ]
